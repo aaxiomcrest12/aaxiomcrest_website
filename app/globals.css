@@ -1,0 +1,19 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;--f-display:'Space Grotesk Variable',system-ui,sans-serif;--f-body:'Inter Variable',system-ui,sans-serif;--f-mono:'JetBrains Mono Variable',ui-monospace,monospace}body{@apply bg-white text-ink font-sans antialiased}
+:focus-visible{outline:2px solid #19B77A;outline-offset:3px}
+.wrap{@apply mx-auto w-full max-w-7xl px-6 lg:px-10}
+.h1{@apply font-display font-semibold tracking-tight leading-[1.02] text-5xl md:text-7xl}
+.h2{@apply font-display font-semibold tracking-tight leading-tight text-3xl md:text-5xl}
+.btn{@apply inline-flex items-center gap-2 px-6 py-3 text-sm font-medium transition active:scale-[.98]}
+.grid-bg{background-image:linear-gradient(rgba(166,178,197,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(166,178,197,.12) 1px,transparent 1px);background-size:56px 56px}
+@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.drift{animation:drift 8s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes mq{to{transform:translateX(-50%)}}
+.spin-a{animation:spin 40s linear infinite}.spin-b{animation:spin 70s linear infinite reverse}.mq{animation:mq 40s linear infinite}
+.shine{background:linear-gradient(110deg,#fff 30%,#19B77A 50%,#fff 70%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
+@keyframes sh{to{background-position:-200% 0}}
+.legal{@apply space-y-4 text-ink/80 leading-relaxed}
+.legal h2{@apply font-display text-2xl text-ink pt-6}
+.legal ul{@apply list-disc pl-6 space-y-2}
+.legal a{@apply text-navy underline hover:text-emerald}
